@@ -1,6 +1,6 @@
 # AI Shopping Assistant
 
-A conversational AI shopping assistant built with LangChain tool calling, Google Gemini (`gemini-3.5-flash-lite`), the [DummyJSON](https://dummyjson.com) Products API, and a Gradio chat interface.
+A simple conversational AI shopping assistant built as a hands-on exercise to practice tool calling using LangChain tool calling, Google Gemini (`gemini-3.5-flash-lite`), the [DummyJSON](https://dummyjson.com) Products API, and a Gradio chat interface.
 
 ## Features
 
